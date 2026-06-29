@@ -1,0 +1,30 @@
+# Local agent and repository metadata
+.agents/
+.codex/
+.gitrepo/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.*_token
+.*api_key
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.part

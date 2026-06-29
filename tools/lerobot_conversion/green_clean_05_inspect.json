@@ -1,0 +1,838 @@
+{
+  "inspector": {
+    "mode": "read_only",
+    "dataset_was_modified": false,
+    "sample_parquets_requested": 3
+  },
+  "dataset_root": "/home/rvsa/.cache/huggingface/dataset/datasets--EricChen06--green_clean_05/snapshots/fabb53456c36fec3aae43c9afb2a03e4e3cf8c10",
+  "version": {
+    "declared": "v2.1",
+    "inferred": "v2",
+    "evidence": [
+      "info.codebase_version=v2.1",
+      "meta/episodes.jsonl exists (v2-style)",
+      "meta/tasks.jsonl exists (v2-style)"
+    ]
+  },
+  "metadata_presence": {
+    "meta/info.json": true,
+    "meta/modality.json": false,
+    "meta/tasks.jsonl": true,
+    "meta/tasks.parquet": false,
+    "meta/episodes.jsonl": true,
+    "meta/episodes": false,
+    "meta/stats.json": false,
+    "meta/stats_gr00t.json": false
+  },
+  "info_json": {
+    "codebase_version": "v2.1",
+    "robot_type": "bimanual",
+    "total_episodes": 50,
+    "total_frames": 45282,
+    "total_tasks": 1,
+    "total_videos": 0,
+    "total_chunks": 1,
+    "chunks_size": 1000,
+    "fps": 30,
+    "splits": {
+      "train": "0:50"
+    },
+    "data_path": "data/chunk-{episode_chunk:03d}/episode_{episode_index:06d}.parquet",
+    "video_path": null,
+    "features": {
+      "observation.images.camera0": {
+        "dtype": "image",
+        "shape": [
+          224,
+          224,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "observation.images.camera1": {
+        "dtype": "image",
+        "shape": [
+          224,
+          224,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "observation.images.tactile_left_0": {
+        "dtype": "image",
+        "shape": [
+          224,
+          224,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "observation.images.tactile_right_0": {
+        "dtype": "image",
+        "shape": [
+          224,
+          224,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "observation.images.tactile_left_1": {
+        "dtype": "image",
+        "shape": [
+          224,
+          224,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "observation.images.tactile_right_1": {
+        "dtype": "image",
+        "shape": [
+          224,
+          224,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          20
+        ],
+        "names": [
+          "observation.state"
+        ]
+      },
+      "actions": {
+        "dtype": "float32",
+        "shape": [
+          20
+        ],
+        "names": [
+          "actions"
+        ]
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "modality_json": null,
+  "tasks_metadata": {
+    "path": "meta/tasks.jsonl",
+    "format": "jsonl",
+    "row_count": 1,
+    "keys": [
+      "task",
+      "task_index"
+    ],
+    "samples": [
+      {
+        "task_index": 0,
+        "task": "Pick up the green test tube and use the test tube brush to clean it."
+      }
+    ]
+  },
+  "episodes_metadata": {
+    "path": "meta/episodes.jsonl",
+    "format": "jsonl",
+    "row_count": 50,
+    "keys": [
+      "episode_index",
+      "length",
+      "tasks"
+    ],
+    "samples": [
+      {
+        "episode_index": 0,
+        "tasks": [
+          "Pick up the green test tube and use the test tube brush to clean it."
+        ],
+        "length": 1324
+      },
+      {
+        "episode_index": 1,
+        "tasks": [
+          "Pick up the green test tube and use the test tube brush to clean it."
+        ],
+        "length": 1042
+      },
+      {
+        "episode_index": 2,
+        "tasks": [
+          "Pick up the green test tube and use the test tube brush to clean it."
+        ],
+        "length": 1010
+      }
+    ]
+  },
+  "data": {
+    "parquet_file_count": 50,
+    "declared_data_path_template": "data/chunk-{episode_chunk:03d}/episode_{episode_index:06d}.parquet",
+    "sampled_files": [
+      {
+        "path": "data/chunk-000/episode_000000.parquet",
+        "columns": {
+          "observation.images.camera0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15724>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.camera1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16117>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_left_0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15539>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_right_0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15259>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_left_1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16531>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_right_1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16936>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.state": {
+            "arrow_type": "fixed_size_list<element: float>[20]",
+            "null_count_in_sample": 0,
+            "element_shape": [
+              20
+            ],
+            "element_dtype": "float64",
+            "example": [
+              8.920635991671588e-06,
+              -2.300548885614262e-06,
+              1.0498803248992772e-06,
+              9.087658690987155e-05,
+              -7.944180106278509e-05,
+              -1.1981495845247991e-05,
+              0.1091359406709671,
+              5.3310368457459845e-06,
+              4.273144077160396e-05,
+              -3.602076685638167e-05,
+              -0.00010713859956013039,
+              0.00026967134908773005,
+              0.00030467897886410356,
+              0.1210109293460846,
+              0.1389460265636444,
+              0.39895379543304443,
+              "... (4 more)"
+            ],
+            "observed_shapes_first_64": [
+              [
+                20
+              ]
+            ]
+          },
+          "actions": {
+            "arrow_type": "fixed_size_list<element: float>[20]",
+            "null_count_in_sample": 0,
+            "element_shape": [
+              20
+            ],
+            "element_dtype": "float64",
+            "example": [
+              2.5564255338395014e-05,
+              -2.277136445627548e-06,
+              -3.0893707503309997e-07,
+              1.0,
+              -9.853074880084023e-05,
+              0.00023411901202052832,
+              9.849181515164673e-05,
+              0.9999999403953552,
+              0.00023525976575911045,
+              0.1091359406709671,
+              1.6052719729486853e-05,
+              0.00010455789742991328,
+              -9.87537277978845e-05,
+              0.999999463558197,
+              0.0007680152193643153,
+              -0.0007027667597867548,
+              "... (4 more)"
+            ],
+            "observed_shapes_first_64": [
+              [
+                20
+              ]
+            ]
+          },
+          "timestamp": {
+            "arrow_type": "float",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "float64",
+            "example": 0.0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "frame_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "episode_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "task_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          }
+        },
+        "inspected_row_count": 64,
+        "row_count": 1324
+      },
+      {
+        "path": "data/chunk-000/episode_000001.parquet",
+        "columns": {
+          "observation.images.camera0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15703>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.camera1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16265>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_left_0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15495>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_right_0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15318>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_left_1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16534>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_right_1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16932>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.state": {
+            "arrow_type": "fixed_size_list<element: float>[20]",
+            "null_count_in_sample": 0,
+            "element_shape": [
+              20
+            ],
+            "element_dtype": "float64",
+            "example": [
+              -4.682186499849195e-06,
+              1.2161967788415495e-05,
+              1.163221327260544e-06,
+              7.30662140995264e-05,
+              -4.973697286914103e-05,
+              -7.74166765040718e-05,
+              0.10915303230285645,
+              -7.521747647842858e-06,
+              -2.3345246518147178e-05,
+              -5.775708814326208e-06,
+              7.929122511995956e-05,
+              2.7491523724165745e-05,
+              -0.00013289833441376686,
+              0.12104635685682297,
+              0.12315292656421661,
+              0.3810097277164459,
+              "... (4 more)"
+            ],
+            "observed_shapes_first_64": [
+              [
+                20
+              ]
+            ]
+          },
+          "actions": {
+            "arrow_type": "fixed_size_list<element: float>[20]",
+            "null_count_in_sample": 0,
+            "element_shape": [
+              20
+            ],
+            "element_dtype": "float64",
+            "example": [
+              -8.20763216324849e-06,
+              1.815541872929316e-05,
+              -6.990567271714099e-07,
+              0.9999999403953552,
+              -0.00012127083755331114,
+              9.700960072223097e-05,
+              0.0001212961578858085,
+              1.0,
+              0.00013584888074547052,
+              0.10915303230285645,
+              -1.0582628419797402e-05,
+              -5.170435179024935e-05,
+              -1.3169782505428884e-05,
+              0.9999999403953552,
+              -0.0003081409668084234,
+              -9.582139318808913e-05,
+              "... (4 more)"
+            ],
+            "observed_shapes_first_64": [
+              [
+                20
+              ]
+            ]
+          },
+          "timestamp": {
+            "arrow_type": "float",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "float64",
+            "example": 0.0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "frame_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "episode_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 1,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 1324,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "task_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          }
+        },
+        "inspected_row_count": 64,
+        "row_count": 1042
+      },
+      {
+        "path": "data/chunk-000/episode_000002.parquet",
+        "columns": {
+          "observation.images.camera0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15768>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.camera1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16333>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_left_0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15500>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_right_0": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:15271>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_left_1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16639>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.images.tactile_right_1": {
+            "arrow_type": "struct<bytes: binary, path: string>",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "object",
+            "example": {
+              "bytes": "<bytes:16898>",
+              "path": "frame_000000.jpg"
+            },
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "observation.state": {
+            "arrow_type": "fixed_size_list<element: float>[20]",
+            "null_count_in_sample": 0,
+            "element_shape": [
+              20
+            ],
+            "element_dtype": "float64",
+            "example": [
+              1.9174423869117163e-05,
+              -3.427973524594563e-06,
+              1.6646414223941974e-05,
+              2.736796704994049e-05,
+              0.00014545822341460735,
+              6.0400067013688385e-05,
+              0.1084059402346611,
+              -1.1813267519755755e-05,
+              1.9363781120773638e-06,
+              -1.7904374544741586e-05,
+              -1.2175144547654781e-05,
+              6.137441232567653e-05,
+              0.00012196534225950018,
+              0.11973588168621063,
+              0.11463126540184021,
+              0.34707382321357727,
+              "... (4 more)"
+            ],
+            "observed_shapes_first_64": [
+              [
+                20
+              ]
+            ]
+          },
+          "actions": {
+            "arrow_type": "fixed_size_list<element: float>[20]",
+            "null_count_in_sample": 0,
+            "element_shape": [
+              20
+            ],
+            "element_dtype": "float64",
+            "example": [
+              3.051889507332817e-05,
+              -4.137122232350521e-06,
+              2.4416412998107262e-05,
+              0.9999999403953552,
+              8.122096915030852e-05,
+              -0.0002205342025263235,
+              -8.125980093609542e-05,
+              1.0,
+              2.9405427994788624e-05,
+              0.1084059402346611,
+              -2.1677247787010856e-05,
+              3.287316872047086e-07,
+              -2.385743755439762e-05,
+              1.0000001192092896,
+              0.00017217632557731122,
+              -0.00010849194222828373,
+              "... (4 more)"
+            ],
+            "observed_shapes_first_64": [
+              [
+                20
+              ]
+            ]
+          },
+          "timestamp": {
+            "arrow_type": "float",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "float64",
+            "example": 0.0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "frame_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "episode_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 2,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 2366,
+            "observed_shapes_first_64": [
+              []
+            ]
+          },
+          "task_index": {
+            "arrow_type": "int64",
+            "null_count_in_sample": 0,
+            "element_shape": [],
+            "element_dtype": "int64",
+            "example": 0,
+            "observed_shapes_first_64": [
+              []
+            ]
+          }
+        },
+        "inspected_row_count": 64,
+        "row_count": 1010
+      }
+    ],
+    "sampled_column_signatures": {
+      "observation.images.camera0, observation.images.camera1, observation.images.tactile_left_0, observation.images.tactile_right_0, observation.images.tactile_left_1, observation.images.tactile_right_1, observation.state, actions, timestamp, frame_index, episode_index, index, task_index": 3
+    }
+  },
+  "videos": {
+    "file_count": 0,
+    "suffix_counts": {},
+    "sample_paths": [],
+    "declared_video_features": {},
+    "declared_video_path_template": null
+  }
+}
